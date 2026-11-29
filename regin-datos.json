@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T18:09:48.516Z",
+  "exportado": "2026-11-29T19:09:55.392Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1187,6 +1187,21 @@
       "obsCierre": null,
       "pasada": false,
       "tsCreacion": 1795975785511
+    },
+    {
+      "id": "INC-261129-004",
+      "fecha": "29/11/2026",
+      "hora": "20:09",
+      "quien": "112",
+      "mensaje": "Jabali",
+      "carretera": "CM-3203",
+      "pk": "35",
+      "zona": "Sur",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1795979392385
     }
   ],
   "tramos": [
