@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T20:37:45.574Z",
+  "exportado": "2026-11-29T20:37:52.545Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1182,9 +1182,9 @@
       "carretera": "CM-412",
       "pk": "264",
       "zona": "Sur",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "21:37",
+      "obsCierre": "Retirado",
       "pasada": false,
       "tsCreacion": 1795975785511
     },
