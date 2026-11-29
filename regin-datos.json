@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T23:29:20.685Z",
+  "exportado": "2026-11-29T23:29:35.565Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1212,9 +1212,9 @@
       "carretera": "CM-220",
       "pk": "20",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "00:29",
+      "obsCierre": "Se retira vehículo y jabalíes",
       "pasada": false,
       "tsCreacion": 1795988845508,
       "notas": [
