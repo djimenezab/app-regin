@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T10:22:43.484Z",
+  "exportado": "2026-11-29T12:04:30.515Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1152,9 +1152,9 @@
       "carretera": "CM-3206",
       "pk": "18",
       "zona": "Sur",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "13:04",
+      "obsCierre": "Cerramos y no encontramos nada",
       "pasada": false,
       "tsCreacion": 1795947756239
     }
