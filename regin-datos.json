@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T20:37:52.545Z",
+  "exportado": "2026-11-29T21:47:28.518Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1202,6 +1202,21 @@
       "obsCierre": "Retirado",
       "pasada": false,
       "tsCreacion": 1795979392385
+    },
+    {
+      "id": "INC-261129-005",
+      "fecha": "29/11/2026",
+      "hora": "22:46",
+      "quien": "112",
+      "mensaje": "Jabalís atropellados",
+      "carretera": "CM-220",
+      "pk": "20",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1795988845508
     }
   ],
   "tramos": [
