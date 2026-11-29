@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T16:41:48.253Z",
+  "exportado": "2026-11-29T18:09:48.516Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1172,6 +1172,21 @@
       "obsCierre": "Se retira el animal",
       "pasada": false,
       "tsCreacion": 1795963638344
+    },
+    {
+      "id": "INC-261129-003",
+      "fecha": "29/11/2026",
+      "hora": "19:08",
+      "quien": "112",
+      "mensaje": "Perro grande, restos en la calzada",
+      "carretera": "CM-412",
+      "pk": "264",
+      "zona": "Sur",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1795975785511
     }
   ],
   "tramos": [
