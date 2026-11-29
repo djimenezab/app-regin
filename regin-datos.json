@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T12:04:30.515Z",
+  "exportado": "2026-11-29T14:47:21.349Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1157,6 +1157,21 @@
       "obsCierre": "Cerramos y no encontramos nada",
       "pasada": false,
       "tsCreacion": 1795947756239
+    },
+    {
+      "id": "INC-261129-002",
+      "fecha": "29/11/2026",
+      "hora": "15:46",
+      "quien": "112",
+      "mensaje": "Perro muerto",
+      "carretera": "CM-3220",
+      "pk": "6",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1795963638344
     }
   ],
   "tramos": [
