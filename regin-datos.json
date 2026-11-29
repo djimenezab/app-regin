@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T14:47:21.349Z",
+  "exportado": "2026-11-29T16:41:48.253Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1167,9 +1167,9 @@
       "carretera": "CM-3220",
       "pk": "6",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "17:41",
+      "obsCierre": "Se retira el animal",
       "pasada": false,
       "tsCreacion": 1795963638344
     }
