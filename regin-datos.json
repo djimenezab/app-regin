@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-29T23:29:35.565Z",
+  "exportado": "2026-11-30T05:46:45.339Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1224,6 +1224,21 @@
           "txt": "26+700"
         }
       ]
+    },
+    {
+      "id": "INC-261130-001",
+      "fecha": "30/11/2026",
+      "hora": "06:46",
+      "quien": "112",
+      "mensaje": "Accidente animal",
+      "carretera": "CM-313",
+      "pk": "68",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1796017602321
     }
   ],
   "tramos": [
