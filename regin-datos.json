@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-30T07:43:55.341Z",
+  "exportado": "2026-11-30T08:14:53.291Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1088,7 +1088,7 @@
       "cerrada": true,
       "horaCierre": "22:20",
       "obsCierre": "Se retiran piedras",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1795807967195
     },
     {
