@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-30T08:14:53.291Z",
+  "exportado": "2026-11-30T09:38:01.756Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1155,7 +1155,7 @@
       "cerrada": true,
       "horaCierre": "13:04",
       "obsCierre": "Cerramos y no encontramos nada",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1795947756239
     },
     {
