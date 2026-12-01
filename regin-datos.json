@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-11-30T09:51:40.483Z",
+  "exportado": "2026-12-01T07:37:04.076Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1073,7 +1073,7 @@
       "cerrada": true,
       "horaCierre": "20:50",
       "obsCierre": "Se retiran restos de grava y plásticos",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1795800257575
     },
     {
