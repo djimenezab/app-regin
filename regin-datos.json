@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-01T07:37:04.076Z",
+  "exportado": "2026-12-01T07:43:20.157Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1103,7 +1103,7 @@
       "cerrada": true,
       "horaCierre": "23:12",
       "obsCierre": "Se retira animal y restos",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1795812203044
     },
     {
