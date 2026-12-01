@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-01T07:50:28.390Z",
+  "exportado": "2026-12-01T08:01:49.710Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1133,7 +1133,7 @@
       "cerrada": true,
       "horaCierre": "20:37",
       "obsCierre": "Se apuntan los daños de la barrera",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1795888081057,
       "notas": [
         {
