@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-02T07:16:24.373Z",
+  "exportado": "2026-12-02T07:20:06.124Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1215,7 +1215,7 @@
       "cerrada": true,
       "horaCierre": "00:29",
       "obsCierre": "Se retira vehículo y jabalíes",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1795988845508,
       "notas": [
         {
