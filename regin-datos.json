@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-01T08:01:49.710Z",
+  "exportado": "2026-12-02T07:16:24.373Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1170,7 +1170,7 @@
       "cerrada": true,
       "horaCierre": "17:41",
       "obsCierre": "Se retira el animal",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1795963638344
     },
     {
