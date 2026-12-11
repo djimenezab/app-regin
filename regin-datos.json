@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-02T07:31:01.142Z",
+  "exportado": "2026-12-11T14:47:27.276Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1239,6 +1239,21 @@
       "obsCierre": "No se encuentra nada.",
       "pasada": true,
       "tsCreacion": 1796017602321
+    },
+    {
+      "id": "INC-261211-001",
+      "fecha": "11/12/2026",
+      "hora": "15:46",
+      "quien": "112",
+      "mensaje": "Restos neumático camión",
+      "carretera": "CM-332",
+      "pk": "15",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797000444265
     }
   ],
   "tramos": [
