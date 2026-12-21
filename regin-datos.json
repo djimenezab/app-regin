@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T13:03:43.915Z",
+  "exportado": "2026-12-21T14:36:21.391Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1291,6 +1291,21 @@
       "obsCierre": null,
       "pasada": false,
       "tsCreacion": 1797858220908
+    },
+    {
+      "id": "INC-261221-003",
+      "fecha": "21/12/2026",
+      "hora": "15:35",
+      "quien": "112",
+      "mensaje": "Señal colgando con peligro de caer a calzada. Unos 500 antes de Vianos.",
+      "carretera": "CM-3216",
+      "pk": "",
+      "zona": "Sur",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797863778387
     }
   ],
   "tramos": [
