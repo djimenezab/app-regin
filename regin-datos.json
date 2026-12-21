@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-14T12:58:08.180Z",
+  "exportado": "2026-12-21T10:53:01.559Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1254,6 +1254,21 @@
       "obsCierre": "Se limpia todo",
       "pasada": true,
       "tsCreacion": 1797000444265
+    },
+    {
+      "id": "INC-261221-001",
+      "fecha": "21/12/2026",
+      "hora": "11:52",
+      "quien": "112",
+      "mensaje": "Caída limones",
+      "carretera": "CM-3220",
+      "pk": "13",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797850378555
     }
   ],
   "tramos": [
