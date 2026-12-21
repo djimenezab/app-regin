@@ -1,6 +1,6 @@
 {
-  "version": "1.9",
-  "exportado": "2026-12-21T10:53:01.559Z",
+  "version": "1.3",
+  "exportado": "2026-12-21T11:58:32.524Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1264,9 +1264,9 @@
       "carretera": "CM-3220",
       "pk": "13",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "12:57",
+      "obsCierre": "Se limpian restos",
       "pasada": false,
       "tsCreacion": 1797850378555
     }
