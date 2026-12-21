@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T14:37:25.484Z",
+  "exportado": "2026-12-21T14:37:38.414Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1759,8 +1759,8 @@
   ],
   "coordinadores": {
     "norte": {
-      "nombre": "Francisco J. Céspedes",
-      "tel": "675834748"
+      "nombre": "Fco. Zornoza",
+      "tel": "687869145"
     },
     "sur": {
       "nombre": "Fco. Javier Sánchez",
@@ -1833,7 +1833,7 @@
     }
   ],
   "turno": {
-    "norte": "1783320263298",
+    "norte": "1797863842482",
     "sur": "1781781672244"
   },
   "cambiosTurno": [],
