@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T12:03:08.437Z",
+  "exportado": "2026-12-21T13:03:43.915Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1276,6 +1276,21 @@
           "txt": "13+200"
         }
       ]
+    },
+    {
+      "id": "INC-261221-002",
+      "fecha": "21/12/2026",
+      "hora": "14:03",
+      "quien": "112",
+      "mensaje": "Obstáculo grande plástico",
+      "carretera": "CM-313",
+      "pk": "139",
+      "zona": "Sur",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797858220908
     }
   ],
   "tramos": [
