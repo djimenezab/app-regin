@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T16:57:11.214Z",
+  "exportado": "2026-12-21T18:11:16.730Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1328,6 +1328,21 @@
       "obsCierre": null,
       "pasada": false,
       "tsCreacion": 1797872228207
+    },
+    {
+      "id": "INC-261221-005",
+      "fecha": "21/12/2026",
+      "hora": "19:10",
+      "quien": "112",
+      "mensaje": "Rama gasolinera Meroil",
+      "carretera": "CM-3205",
+      "pk": "5",
+      "zona": "Sur",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797876673727
     }
   ],
   "tramos": [
