@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T14:36:27.703Z",
+  "exportado": "2026-12-21T14:36:39.204Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1763,8 +1763,8 @@
       "tel": "675834748"
     },
     "sur": {
-      "nombre": "Miguel A. Mtnez. Córcoles",
-      "tel": "648587771"
+      "nombre": "Fco. Javier Sánchez",
+      "tel": "617582479"
     }
   },
   "agenda": [
@@ -1828,7 +1828,7 @@
   ],
   "turno": {
     "norte": "1783320263298",
-    "sur": "1783320305442"
+    "sur": "1781781672244"
   },
   "cambiosTurno": [],
   "documentos": [
