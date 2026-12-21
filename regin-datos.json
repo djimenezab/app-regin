@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T15:13:34.758Z",
+  "exportado": "2026-12-21T16:00:15.578Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1286,9 +1286,9 @@
       "carretera": "CM-313",
       "pk": "139",
       "zona": "Sur",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "17:00",
+      "obsCierre": "Se queda limpio",
       "pasada": false,
       "tsCreacion": 1797858220908
     },
