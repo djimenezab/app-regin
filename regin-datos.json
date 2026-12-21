@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T21:17:34.859Z",
+  "exportado": "2026-12-21T21:56:37.699Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1353,9 +1353,9 @@
       "carretera": "CM-220",
       "pk": "23",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "22:56",
+      "obsCierre": "Se retira un plástico en el 22+200",
       "pasada": false,
       "tsCreacion": 1797885205587
     }
