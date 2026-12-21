@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T14:37:38.414Z",
+  "exportado": "2026-12-21T15:13:20.555Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1305,7 +1305,14 @@
       "horaCierre": null,
       "obsCierre": null,
       "pasada": false,
-      "tsCreacion": 1797863778387
+      "tsCreacion": 1797863778387,
+      "notas": [
+        {
+          "id": "1797865997532",
+          "ts": "21/12 16:13",
+          "txt": "Se reparará en día siguiente en jornada laboral"
+        }
+      ]
     }
   ],
   "tramos": [
