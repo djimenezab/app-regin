@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-21T19:14:48.102Z",
+  "exportado": "2026-12-21T20:33:28.590Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1343,6 +1343,21 @@
       "obsCierre": null,
       "pasada": false,
       "tsCreacion": 1797876673727
+    },
+    {
+      "id": "INC-261221-006",
+      "fecha": "21/12/2026",
+      "hora": "21:33",
+      "quien": "112",
+      "mensaje": "Jabalí muerto",
+      "carretera": "CM-220",
+      "pk": "23",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797885205587
     }
   ],
   "tramos": [
