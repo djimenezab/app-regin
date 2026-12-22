@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-22T11:12:30.595Z",
+  "exportado": "2026-12-22T12:52:18.355Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1373,6 +1373,21 @@
       "obsCierre": null,
       "pasada": false,
       "tsCreacion": 1797937947589
+    },
+    {
+      "id": "INC-261222-002",
+      "fecha": "22/12/2026",
+      "hora": "13:45",
+      "quien": "112",
+      "mensaje": "Piedras en la calzada",
+      "carretera": "CM-3205",
+      "pk": "9",
+      "zona": "Sur",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797943935351
     }
   ],
   "tramos": [
