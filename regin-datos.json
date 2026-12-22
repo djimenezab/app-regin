@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-22T13:43:42.398Z",
+  "exportado": "2026-12-22T13:44:09.697Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1388,6 +1388,21 @@
       "obsCierre": "Se quita una piedra",
       "pasada": false,
       "tsCreacion": 1797943935351
+    },
+    {
+      "id": "INC-261222-003",
+      "fecha": "22/12/2026",
+      "hora": "14:43",
+      "quien": "112",
+      "mensaje": "Restos de accidente",
+      "carretera": "CM-332",
+      "pk": "19",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797947046695
     }
   ],
   "tramos": [
