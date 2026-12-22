@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-22T21:58:10.916Z",
+  "exportado": "2026-12-22T23:26:16.162Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1420,9 +1420,9 @@
       "carretera": "CM-412",
       "pk": "336",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "00:26",
+      "obsCierre": "Se retira el jabali",
       "pasada": false,
       "tsCreacion": 1797976643753
     }
