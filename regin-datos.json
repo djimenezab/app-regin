@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-22T21:57:57.868Z",
+  "exportado": "2026-12-22T21:58:10.916Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1398,9 +1398,9 @@
       "carretera": "CM-332",
       "pk": "19",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "22:58",
+      "obsCierre": "17:30",
       "pasada": false,
       "tsCreacion": 1797947046695,
       "notas": [
