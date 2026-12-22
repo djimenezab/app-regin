@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-22T14:03:17.168Z",
+  "exportado": "2026-12-22T21:57:26.755Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1403,6 +1403,21 @@
       "obsCierre": null,
       "pasada": false,
       "tsCreacion": 1797947046695
+    },
+    {
+      "id": "INC-261222-004",
+      "fecha": "22/12/2026",
+      "hora": "22:56",
+      "quien": "112",
+      "mensaje": "Jabali en 336 337 carril derecho hacia Hellin",
+      "carretera": "CM-412",
+      "pk": "336",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1797976643753
     }
   ],
   "tramos": [
