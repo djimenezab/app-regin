@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-22T12:52:18.355Z",
+  "exportado": "2026-12-22T13:43:42.398Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1383,9 +1383,9 @@
       "carretera": "CM-3205",
       "pk": "9",
       "zona": "Sur",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "14:43",
+      "obsCierre": "Se quita una piedra",
       "pasada": false,
       "tsCreacion": 1797943935351
     }
