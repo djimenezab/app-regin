@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-23T17:47:35.185Z",
+  "exportado": "2026-12-23T19:55:00.919Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1425,6 +1425,21 @@
       "obsCierre": "Se retira el jabali",
       "pasada": false,
       "tsCreacion": 1797976643753
+    },
+    {
+      "id": "INC-261223-004",
+      "fecha": "23/12/2026",
+      "hora": "20:54",
+      "quien": "112",
+      "mensaje": "Jabali atropellado restos en calzada",
+      "carretera": "CM-3201",
+      "pk": "27",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1798055697914
     }
   ],
   "tramos": [
