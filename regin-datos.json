@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-23T22:41:01.404Z",
+  "exportado": "2026-12-23T23:03:30.048Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1440,6 +1440,21 @@
       "obsCierre": "Se limpian restos",
       "pasada": false,
       "tsCreacion": 1798055697914
+    },
+    {
+      "id": "INC-261224-001",
+      "fecha": "24/12/2026",
+      "hora": "00:01",
+      "quien": "112",
+      "mensaje": "Piedras o algo similar",
+      "carretera": "CM-3121",
+      "pk": "24",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1798067007044
     }
   ],
   "tramos": [
