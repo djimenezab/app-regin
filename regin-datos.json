@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-24T09:57:13.255Z",
+  "exportado": "2026-12-24T11:58:48.653Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1497,9 +1497,9 @@
       "carretera": "CM-412",
       "pk": "281",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "12:58",
+      "obsCierre": "Se retira animal",
       "pasada": false,
       "tsCreacion": 1798106230254
     }
