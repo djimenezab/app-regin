@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-23T23:03:30.048Z",
+  "exportado": "2026-12-24T00:23:09.167Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1450,9 +1450,9 @@
       "carretera": "CM-3121",
       "pk": "24",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "01:22",
+      "obsCierre": "Restos del punto limpio esparcidos",
       "pasada": false,
       "tsCreacion": 1798067007044
     }
