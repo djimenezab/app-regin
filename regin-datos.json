@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-24T00:23:09.167Z",
+  "exportado": "2026-12-24T05:29:41.024Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1455,6 +1455,21 @@
       "obsCierre": "Restos del punto limpio esparcidos",
       "pasada": false,
       "tsCreacion": 1798067007044
+    },
+    {
+      "id": "INC-261224-002",
+      "fecha": "24/12/2026",
+      "hora": "06:27",
+      "quien": "112",
+      "mensaje": "Desde zarza de tajo a la solana a un corzo atropellado",
+      "carretera": "CM-313",
+      "pk": "",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1798090178014
     }
   ],
   "tramos": [
