@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-24T05:29:41.024Z",
+  "exportado": "2026-12-24T05:30:38.057Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1469,7 +1469,14 @@
       "horaCierre": null,
       "obsCierre": null,
       "pasada": false,
-      "tsCreacion": 1798090178014
+      "tsCreacion": 1798090178014,
+      "notas": [
+        {
+          "id": "1798090235056",
+          "ts": "24/12 06:30",
+          "txt": "Unos kilómetros antes de la solana"
+        }
+      ]
     }
   ],
   "tramos": [
