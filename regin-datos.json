@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-24T09:56:53.418Z",
+  "exportado": "2026-12-24T09:57:13.255Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1487,6 +1487,21 @@
           "txt": "102+300"
         }
       ]
+    },
+    {
+      "id": "INC-261224-004",
+      "fecha": "24/12/2026",
+      "hora": "10:56",
+      "quien": "112",
+      "mensaje": "Perro muerto",
+      "carretera": "CM-412",
+      "pk": "281",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1798106230254
     }
   ],
   "tramos": [
