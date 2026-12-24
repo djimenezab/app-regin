@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-24T09:38:55.251Z",
+  "exportado": "2026-12-24T09:56:53.418Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1487,21 +1487,6 @@
           "txt": "102+300"
         }
       ]
-    },
-    {
-      "id": "INC-261224-003",
-      "fecha": "24/12/2026",
-      "hora": "10:38",
-      "quien": "112",
-      "mensaje": "Perro muerto en arcén",
-      "carretera": "CM-412",
-      "pk": "281",
-      "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
-      "pasada": false,
-      "tsCreacion": 1798105132243
     }
   ],
   "tramos": [
