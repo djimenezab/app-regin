@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-24T08:38:27.075Z",
+  "exportado": "2026-12-24T08:39:08.834Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1465,9 +1465,9 @@
       "carretera": "CM-313",
       "pk": "",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "09:38",
+      "obsCierre": "8:30 se hace cargo gc esta vivo",
       "pasada": false,
       "tsCreacion": 1798090178014,
       "notas": [
