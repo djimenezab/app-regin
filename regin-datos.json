@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-25T21:42:15.080Z",
+  "exportado": "2026-12-25T21:43:49.957Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1966,6 +1966,14 @@
       "pkFin": "269+000",
       "tramoDesc": "Isso - Hellín",
       "obs": "CEDIDO AYTO. HELLÍN"
+    },
+    {
+      "carretera": "CM-3111",
+      "zona": "Norte",
+      "pkIni": "25+500",
+      "pkFin": "31+000",
+      "tramoDesc": "L.P. Ciudad Real - A-43",
+      "obs": ""
     }
   ],
   "coordinadores": {
