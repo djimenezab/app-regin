@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-24T11:58:48.653Z",
+  "exportado": "2026-12-25T21:42:06.049Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1502,6 +1502,21 @@
       "obsCierre": "Se retira animal",
       "pasada": false,
       "tsCreacion": 1798106230254
+    },
+    {
+      "id": "INC-261225-001",
+      "fecha": "25/12/2026",
+      "hora": "22:39",
+      "quien": "112",
+      "mensaje": "Jabalibatropellado, 5 kilómetros antes de Socuellamos desde Villarrobledo",
+      "carretera": "CM-3111",
+      "pk": "26",
+      "zona": null,
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1798234923046
     }
   ],
   "tramos": [
