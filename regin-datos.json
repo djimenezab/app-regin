@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-26T00:17:06.948Z",
+  "exportado": "2026-12-26T12:07:22.828Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1517,6 +1517,21 @@
       "obsCierre": "No se encuentra el animal.",
       "pasada": false,
       "tsCreacion": 1798234923046
+    },
+    {
+      "id": "INC-261226-001",
+      "fecha": "26/12/2026",
+      "hora": "13:06",
+      "quien": "112",
+      "mensaje": "Restos de accidente, limpiar",
+      "carretera": "CM-316",
+      "pk": "15",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1798286839826
     }
   ],
   "tramos": [
