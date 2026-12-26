@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-26T12:39:58.560Z",
+  "exportado": "2026-12-26T13:57:50.320Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1527,9 +1527,9 @@
       "carretera": "CM-316",
       "pk": "15",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "14:57",
+      "obsCierre": "Se retiran plásticos del accidente",
       "pasada": false,
       "tsCreacion": 1798286839826,
       "notas": [
