@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-26T12:07:22.828Z",
+  "exportado": "2026-12-26T12:39:58.560Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1531,7 +1531,14 @@
       "horaCierre": null,
       "obsCierre": null,
       "pasada": false,
-      "tsCreacion": 1798286839826
+      "tsCreacion": 1798286839826,
+      "notas": [
+        {
+          "id": "1798288795549",
+          "ts": "26/12 13:39",
+          "txt": "G.C.T es el PK 38"
+        }
+      ]
     }
   ],
   "tramos": [
