@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-26T13:57:50.320Z",
+  "exportado": "2026-12-27T09:07:25.142Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1539,6 +1539,21 @@
           "txt": "G.C.T es el PK 38"
         }
       ]
+    },
+    {
+      "id": "INC-261227-001",
+      "fecha": "27/12/2026",
+      "hora": "10:06",
+      "quien": "112",
+      "mensaje": "Lezuza limpiar restos de accidente coche moto",
+      "carretera": "CM-313",
+      "pk": "65",
+      "zona": "Norte",
+      "cerrada": false,
+      "horaCierre": null,
+      "obsCierre": null,
+      "pasada": false,
+      "tsCreacion": 1798362442140
     }
   ],
   "tramos": [
