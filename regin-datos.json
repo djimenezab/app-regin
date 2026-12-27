@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-27T09:07:25.142Z",
+  "exportado": "2026-12-27T10:55:23.582Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1549,9 +1549,9 @@
       "carretera": "CM-313",
       "pk": "65",
       "zona": "Norte",
-      "cerrada": false,
-      "horaCierre": null,
-      "obsCierre": null,
+      "cerrada": true,
+      "horaCierre": "11:54",
+      "obsCierre": "Se limpian restos de moto y coche",
       "pasada": false,
       "tsCreacion": 1798362442140
     }
