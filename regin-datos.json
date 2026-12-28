@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-28T13:02:41.600Z",
+  "exportado": "2026-12-28T13:21:41.118Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1401,7 +1401,7 @@
       "cerrada": true,
       "horaCierre": "00:26",
       "obsCierre": "Se retira el jabali",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1797976643753
     },
     {
