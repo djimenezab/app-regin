@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-28T12:19:55.780Z",
+  "exportado": "2026-12-28T12:31:07.005Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1319,7 +1319,7 @@
       "cerrada": true,
       "horaCierre": "22:17",
       "obsCierre": "No se encuentra nada en la calzada",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1797876673727
     },
     {
