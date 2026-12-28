@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-28T12:31:07.005Z",
+  "exportado": "2026-12-28T12:41:36.617Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1334,7 +1334,7 @@
       "cerrada": true,
       "horaCierre": "22:56",
       "obsCierre": "Se retira un plástico en el 22+200",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1797885205587
     },
     {
