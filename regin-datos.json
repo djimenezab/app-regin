@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-28T12:15:00.274Z",
+  "exportado": "2026-12-28T12:19:55.780Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1304,7 +1304,7 @@
       "cerrada": true,
       "horaCierre": "20:14",
       "obsCierre": "Se retira perro grande",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1797872228207
     },
     {
