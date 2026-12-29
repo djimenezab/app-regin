@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-28T13:21:41.118Z",
+  "exportado": "2026-12-29T17:31:59.422Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1416,7 +1416,7 @@
       "cerrada": true,
       "horaCierre": "23:40",
       "obsCierre": "Se limpian restos",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1798055697914
     },
     {
