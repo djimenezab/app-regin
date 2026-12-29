@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-29T18:19:29.001Z",
+  "exportado": "2026-12-29T18:19:46.255Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1336,21 +1336,6 @@
       "obsCierre": "Se retira un plástico en el 22+200",
       "pasada": true,
       "tsCreacion": 1797885205587
-    },
-    {
-      "id": "INC-261222-001",
-      "fecha": "22/12/2026",
-      "hora": "12:11",
-      "quien": "112",
-      "mensaje": "Km 1 y 2 camión averiado",
-      "carretera": "CM-3133",
-      "pk": "1",
-      "zona": "Sur",
-      "cerrada": true,
-      "horaCierre": "15:03",
-      "obsCierre": "Se retira el camión",
-      "pasada": false,
-      "tsCreacion": 1797937947589
     },
     {
       "id": "INC-261222-002",
