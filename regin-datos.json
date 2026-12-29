@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-29T17:31:59.422Z",
+  "exportado": "2026-12-29T17:39:40.622Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1446,7 +1446,7 @@
       "cerrada": true,
       "horaCierre": "09:38",
       "obsCierre": "8:30 se hace cargo gc esta vivo",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1798090178014,
       "notas": [
         {
