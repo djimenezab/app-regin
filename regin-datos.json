@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-29T18:11:20.173Z",
+  "exportado": "2026-12-29T18:19:29.001Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1530,7 +1530,7 @@
       "cerrada": true,
       "horaCierre": "11:54",
       "obsCierre": "Se limpian restos de moto y coche",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1798362442140
     }
   ],
