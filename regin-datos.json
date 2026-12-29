@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "exportado": "2026-12-29T17:39:40.622Z",
+  "exportado": "2026-12-29T17:46:40.497Z",
   "incidencias": [
     {
       "id": "INC-260928-001",
@@ -1431,7 +1431,7 @@
       "cerrada": true,
       "horaCierre": "01:22",
       "obsCierre": "Restos del punto limpio esparcidos",
-      "pasada": false,
+      "pasada": true,
       "tsCreacion": 1798067007044
     },
     {
